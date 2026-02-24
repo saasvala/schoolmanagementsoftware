@@ -1,9 +1,9 @@
 {
-  "deployment_id": "8247ed53-5914-4e44-9f57-50d4059b6290",
+  "deployment_id": "107ad0db-c0a8-4a38-9fd2-eb56e8eceeb1",
   "project": "schoolmanagementsoftware",
   "environment": "production",
   "branch": "main",
-  "server": "SoftwareVala Main",
-  "deployed_at": "2026-02-24T01:27:09.962Z",
+  "server": "VPS-72.61.236.249",
+  "deployed_at": "2026-02-24T03:15:53.899Z",
   "triggered_by": "VALA AI"
 }
